@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "zip30.tar.gz",
+      "gost12": "ebe6a25c268e3a90029d4409b0ccc3a040e3dca98991628812414d055ec5fcf9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "zip30.tar.gz",
+      "remote_url": "http://downloads.sourceforge.net/infozip/zip30.tar.gz",
+      "sha256": "f0e8bb1f9b7eb0b01285495a2699df3a4b766784c1765a8f1aeedf63c0806369",
+      "size": 1118845,
+      "token": "http://downloads.sourceforge.net/infozip/zip30.tar.gz",
+      "wanted": "zip30.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "zip",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0-1",
+    "name": "zip",
+    "release": "1",
+    "version": "3.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "zip.spec",
+    "gost12": "8d73d18f95163bdac5a511b6dd9b14010673706237af949207e868a4272c2db7",
+    "preprocessed_sha256": "cec9609b38af5fde589079a5462178e4c28f21578e6dbc597ca291f756949728",
+    "sha256": "402aa8921a84f16da2dc5ef19601113d0e7f0471291453661daa889f9be023cb"
+  }
+}

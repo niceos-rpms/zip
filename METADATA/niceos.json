@@ -1,0 +1,90 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:zip:zip:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/zip@3.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0c176991f401923042fcb9812c88d637e25a7d81e3fd5a1d0c87d7518dce3d69",
+  "metadata_format": 2,
+  "package_dir": "zip",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/zip.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "zip30.tar.gz",
+        "gost12": "ebe6a25c268e3a90029d4409b0ccc3a040e3dca98991628812414d055ec5fcf9",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "zip30.tar.gz",
+        "remote_url": "http://downloads.sourceforge.net/infozip/zip30.tar.gz",
+        "sha256": "f0e8bb1f9b7eb0b01285495a2699df3a4b766784c1765a8f1aeedf63c0806369",
+        "size": 1118845,
+        "token": "http://downloads.sourceforge.net/infozip/zip30.tar.gz",
+        "wanted": "zip30.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.0-1",
+    "gost12": "8d73d18f95163bdac5a511b6dd9b14010673706237af949207e868a4272c2db7",
+    "license": "Info-ZIP",
+    "name_tag": "zip",
+    "preprocessed_sha256": "cec9609b38af5fde589079a5462178e4c28f21578e6dbc597ca291f756949728",
+    "release": "1",
+    "sha256": "402aa8921a84f16da2dc5ef19601113d0e7f0471291453661daa889f9be023cb",
+    "summary": "A file archiving and compression program",
+    "url": "http://downloads.sourceforge.net/infozip",
+    "version": "3.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net"
+    ]
+  }
+}
